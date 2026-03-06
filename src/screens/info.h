@@ -1,0 +1,3 @@
+#include <GxEPD2_BW.h>
+
+void infoScreen(GxEPD2_BW<GxEPD2_579_GDEY0579T93, GxEPD2_579_GDEY0579T93::HEIGHT> &display);
